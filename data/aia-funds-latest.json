@@ -3,18 +3,18 @@
     "fundCode": "AIDS",
     "fundName": "AIA Infinite Dividend-Focus SGD Fund",
     "currency": "SGD",
-    "nav": "0.98454",
-    "valuationDate": "2026-12-09",
-    "checkedAt": "2026-12-10T15:20:58.367Z",
+    "nav": "0.95169",
+    "valuationDate": "2026-12-15",
+    "checkedAt": "2026-12-16T12:20:25.949Z",
     "sourceUrl": "https://www.aia.com.my/en/about-aia/financial-investment-info/investment-linked-funds/fund-info/details.html?currency=SGD&id=AIDS&pt=AIA+Infinite+Dividend-Focus+SGD+Fund"
   },
   {
     "fundCode": "AIDU",
     "fundName": "AIA Infinite Dividend-Focus USD Fund",
     "currency": "USD",
-    "nav": "0.96931",
-    "valuationDate": "2026-12-09",
-    "checkedAt": "2026-12-10T15:20:58.367Z",
+    "nav": "0.93258",
+    "valuationDate": "2026-12-15",
+    "checkedAt": "2026-12-16T12:20:25.949Z",
     "sourceUrl": "https://www.aia.com.my/en/about-aia/financial-investment-info/investment-linked-funds/fund-info/details.html?currency=USD&id=AIDU&pt=AIA+Infinite+Dividend-Focus+USD+Fund"
   }
 ]
